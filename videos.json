@@ -1,0 +1,18 @@
+{
+  "series": [
+    { "id": "everyday", "name": "Everyday Orthodoxy", "youtubePlaylist": "PLAwilro_VSzU" },
+    { "id": "saints", "name": "Saints of the Church", "youtubePlaylist": "PLErtwAx8wicY" },
+    { "id": "nativity", "name": "Feasts & Fasts: The Nativity Season", "youtubePlaylist": "PLcK9OmyK_NsY" }
+  ],
+  "videos": [
+    { "id": "maCPExEv9AQ", "title": "Why Do Orthodox Christians Pray Before Meals?", "series": "everyday", "episode": 8 },
+    { "id": "156czw5Nevw", "title": "What Is the Jesus Prayer? Orthodox Prayer Rope Explained", "series": "everyday", "episode": 7 },
+    { "id": "bU0AK364pZw", "title": "Why Is St. Nicholas Famous for Secret Gifts? Orthodox Feast Explained", "series": "saints", "episode": 6 },
+    { "id": "uLe0G8E7T3A", "title": "What Is Holy Water? Orthodox Theophany Explained", "series": "nativity", "episode": 10 },
+    { "id": "g0k4yjhe4AI", "title": "Why Do Orthodox Christians Fast 40 Days Before the Nativity of Christ?", "series": "nativity", "episode": 1 },
+    { "id": "sF53gJFpPBc", "title": "Why Do Orthodox Christians Stand in Church? Candles Explained", "series": "everyday", "episode": 5 },
+    { "id": "KFGk7ZCdEhg", "title": "Why Do Orthodox Christians Kiss Icons?", "series": "everyday", "episode": 4 },
+    { "id": "A4X0H3z_kM8", "title": "Why Do Orthodox Christians Make the Sign of the Cross?", "series": "everyday", "episode": 2 },
+    { "id": "AYaWv5bZQWI", "title": "Why Is St. Andrew Called the First-Called? Orthodox Feast Explained", "series": "saints", "episode": 3 }
+  ]
+}
