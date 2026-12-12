@@ -1,7 +1,204 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://emberandicon.com/</loc></url>
-  <url><loc>https://emberandicon.com/watch.html</loc></url>
-  <url><loc>https://emberandicon.com/about.html</loc></url>
-  <url><loc>https://emberandicon.com/privacy.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://emberandicon.com/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
+  <url><loc>https://emberandicon.com/watch.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://emberandicon.com/episodes/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+  <url><loc>https://emberandicon.com/about.html</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://emberandicon.com/privacy.html</loc><lastmod>2026-12-11</lastmod><priority>0.2</priority></url>
+  <url>
+    <loc>https://emberandicon.com/episodes/why-do-orthodox-christians-fast-before-christmas.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/g0k4yjhe4AI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Why Do Orthodox Christians Fast for 40 Days Before Christmas?</video:title>
+      <video:description>What is the Orthodox Nativity Fast? Why forty days, what is set aside, and when it begins and ends on the Old Calendar. A short cartoon with Theo and Papou.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/g0k4yjhe4AI</video:player_loc>
+      <video:duration>54</video:duration>
+      <video:publication_date>2026-12-10T15:51:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/why-do-orthodox-christians-make-the-sign-of-the-cross.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/A4X0H3z_kM8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Why Do Orthodox Christians Make the Sign of the Cross?</video:title>
+      <video:description>Which fingers do Orthodox Christians use for the sign of the cross, and what do they mean? The Trinity, two natures of Christ, and an early witness from about A.D. 200.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/A4X0H3z_kM8</video:player_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-12-10T15:46:49-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/why-is-st-andrew-called-the-first-called.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/AYaWv5bZQWI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Why Is St. Andrew Called the First-Called?</video:title>
+      <video:description>Why the Orthodox Church calls the Apostle Andrew the First-Called, how he brought Peter to Christ, and when his feast is kept on the Old Calendar.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/AYaWv5bZQWI</video:player_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-10T15:40:29-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/why-do-orthodox-christians-kiss-icons.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/KFGk7ZCdEhg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Why Do Orthodox Christians Kiss Icons?</video:title>
+      <video:description>Do Orthodox Christians worship icons? Why do they kiss them? The Seventh Ecumenical Council, St. John of Damascus and the Incarnation explained simply.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/KFGk7ZCdEhg</video:player_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-12-10T15:47:25-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/why-do-orthodox-christians-stand-in-church-candles-explained.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/sF53gJFpPBc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Why Do Orthodox Christians Stand in Church? (Candles Explained)</video:title>
+      <video:description>Why do Orthodox Christians stand during the service, can you sit, and what do the candles mean? Nicaea canon 20 and the light of Christ, explained simply.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/sF53gJFpPBc</video:player_loc>
+      <video:duration>44</video:duration>
+      <video:publication_date>2026-12-10T15:47:56-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/why-is-st-nicholas-famous-for-secret-gifts.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/bU0AK364pZw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Why Is St. Nicholas Famous for Secret Gifts?</video:title>
+      <video:description>Who was St. Nicholas of Myra and why is he remembered for secret gifts? The story of the three daughters, Matthew 6, and his Orthodox feast on December 6 (Old Calendar).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/bU0AK364pZw</video:player_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-10T16:27:46-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/what-is-the-jesus-prayer-orthodox-prayer-rope.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/156czw5Nevw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>What Is the Jesus Prayer? (The Orthodox Prayer Rope Explained)</video:title>
+      <video:description>What is the Jesus Prayer and what is an Orthodox prayer rope for? The words, the Gospel roots, how to begin, and why we say it again and again.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/156czw5Nevw</video:player_loc>
+      <video:duration>47</video:duration>
+      <video:publication_date>2026-12-10T16:50:33-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/why-do-orthodox-christians-pray-before-meals.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/maCPExEv9AQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Why Do Orthodox Christians Pray Before Meals?</video:title>
+      <video:description>Why do Orthodox Christians say grace before eating and give thanks after? Christ blessing the loaves, St. Paul&#x27;s words and a simple way to begin the habit.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/maCPExEv9AQ</video:player_loc>
+      <video:duration>44</video:duration>
+      <video:publication_date>2026-12-10T16:51:46-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/do-orthodox-christians-have-guardian-angels.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/CpPxTodNnKA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Do Orthodox Christians Have Guardian Angels?</video:title>
+      <video:description>Do Orthodox Christians believe in guardian angels? Matthew 18:10, the prayer at Baptism and St. Basil the Great on the angel given to every believer.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/CpPxTodNnKA</video:player_loc>
+      <video:duration>43</video:duration>
+      <video:publication_date>2026-12-11T14:36:40-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/what-is-holy-water-orthodox-theophany-explained.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/uLe0G8E7T3A/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>What Is Holy Water? (Orthodox Theophany Explained)</video:title>
+      <video:description>What is Orthodox holy water and why is it blessed at Theophany? Christ&#x27;s baptism in the Jordan, the meaning of Theophany and when it falls on the Old Calendar.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/uLe0G8E7T3A</video:player_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-10T16:26:51-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/what-is-an-orthodox-name-day.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/g2tUG5FS6Mc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>What Is an Orthodox Name Day?</video:title>
+      <video:description>What is a name day in the Orthodox Church? Your baptismal patron saint, how it differs from a birthday, and the story of St. Stephen the New.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/g2tUG5FS6Mc</video:player_loc>
+      <video:duration>41</video:duration>
+      <video:publication_date>2026-12-11T14:37:41-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/how-did-a-brick-explain-the-holy-trinity-st-spyridon.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/IVuryaQvYMk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How Did a Brick Explain the Holy Trinity? (St. Spyridon)</video:title>
+      <video:description>The story of St. Spyridon the Wonderworker and the brick at the First Ecumenical Council of Nicaea, and what it teaches about the Holy Trinity. Feast December 12 Old Calendar.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/IVuryaQvYMk</video:player_loc>
+      <video:duration>49</video:duration>
+      <video:publication_date>2026-12-11T14:38:17-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/why-do-orthodox-christians-read-the-psalms-every-day.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/VKY-Lg4MvXg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Why Do Orthodox Christians Read the Psalms Every Day?</video:title>
+      <video:description>Why the Psalter is the prayer book of the Orthodox Church, what a kathisma is, how the whole Psalter is read each week, and an easy way to start.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/VKY-Lg4MvXg</video:player_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2026-12-11T14:38:54-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/what-happened-on-the-first-christmas-orthodox-nativity-story.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/rl5B6YrLqoM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>What Happened on the First Christmas? The Orthodox Nativity Story Explained</video:title>
+      <video:description>The full story of the first Christmas as the Orthodox Church tells it: the prophets, the Annunciation, the cave in Bethlehem, shepherds, the Wise Men and why God became man.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/rl5B6YrLqoM</video:player_loc>
+      <video:duration>487</video:duration>
+      <video:publication_date>2026-12-11T14:35:39-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>

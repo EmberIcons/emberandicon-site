@@ -51,12 +51,18 @@
     box.appendChild(playButton(v));
     art.appendChild(box);
     var h = el("h3", { "class": "video-title" });
-    var a = el("a", {
-      "href": "https://www.youtube.com/shorts/" + encodeURIComponent(v.id),
-      "rel": "noopener"
-    }, v.title);
+    var a = v.page
+      ? el("a", { "href": "episodes/" + encodeURIComponent(v.page) + ".html" }, v.title)
+      : el("a", { "href": "https://www.youtube.com/shorts/" + encodeURIComponent(v.id), "rel": "noopener" }, v.title);
     h.appendChild(a);
     art.appendChild(h);
+    var links = el("p", { "class": "card-links" });
+    if (v.page) {
+      links.appendChild(el("a", { "href": "episodes/" + encodeURIComponent(v.page) + ".html" }, "Read the guide"));
+      links.appendChild(document.createTextNode(" · "));
+    }
+    links.appendChild(el("a", { "href": "https://www.youtube.com/watch?v=" + encodeURIComponent(v.id), "rel": "noopener" }, "Watch on YouTube"));
+    art.appendChild(links);
     return art;
   }
 

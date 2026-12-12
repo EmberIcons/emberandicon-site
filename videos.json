@@ -1,24 +1,24 @@
 {
   "series": [
-    { "id": "everyday", "name": "Everyday Orthodoxy", "youtubePlaylist": "PLAwilro_VSzU" },
-    { "id": "saints", "name": "Saints of the Church", "youtubePlaylist": "PLErtwAx8wicY" },
-    { "id": "nativity", "name": "Feasts & Fasts: The Nativity Season", "youtubePlaylist": "PLcK9OmyK_NsY" }
+    {"id": "everyday", "name": "Everyday Orthodoxy", "youtubePlaylist": "PLAwilro_VSzU"},
+    {"id": "saints", "name": "Saints of the Church", "youtubePlaylist": "PLErtwAx8wicY"},
+    {"id": "nativity", "name": "Feasts & Fasts: The Nativity Season", "youtubePlaylist": "PLcK9OmyK_NsY"}
   ],
   "videos": [
-    { "id": "rl5B6YrLqoM", "title": "What Happened on the First Christmas? The Orthodox Nativity Story Explained", "series": "nativity" },
-    { "id": "VKY-Lg4MvXg", "title": "Why Do Orthodox Christians Read the Psalms Every Day?", "series": "everyday", "episode": 17 },
-    { "id": "IVuryaQvYMk", "title": "How Did a Brick Explain the Holy Trinity? St. Spyridon", "series": "saints", "episode": 16 },
-    { "id": "g2tUG5FS6Mc", "title": "What Is an Orthodox Name Day?", "series": "everyday", "episode": 15 },
-    { "id": "AqEsGDmRraM", "title": "Who Was St. Herman of Alaska? Orthodox Saint Explained", "series": "saints", "episode": 12 },
-    { "id": "CpPxTodNnKA", "title": "Do Orthodox Christians Have Guardian Angels?", "series": "everyday", "episode": 9 },
-    { "id": "maCPExEv9AQ", "title": "Why Do Orthodox Christians Pray Before Meals?", "series": "everyday", "episode": 8 },
-    { "id": "156czw5Nevw", "title": "What Is the Jesus Prayer? Orthodox Prayer Rope Explained", "series": "everyday", "episode": 7 },
-    { "id": "bU0AK364pZw", "title": "Why Is St. Nicholas Famous for Secret Gifts? Orthodox Feast Explained", "series": "saints", "episode": 6 },
-    { "id": "uLe0G8E7T3A", "title": "What Is Holy Water? Orthodox Theophany Explained", "series": "nativity", "episode": 10 },
-    { "id": "g0k4yjhe4AI", "title": "Why Do Orthodox Christians Fast 40 Days Before the Nativity of Christ?", "series": "nativity", "episode": 1 },
-    { "id": "sF53gJFpPBc", "title": "Why Do Orthodox Christians Stand in Church? Candles Explained", "series": "everyday", "episode": 5 },
-    { "id": "KFGk7ZCdEhg", "title": "Why Do Orthodox Christians Kiss Icons?", "series": "everyday", "episode": 4 },
-    { "id": "A4X0H3z_kM8", "title": "Why Do Orthodox Christians Make the Sign of the Cross?", "series": "everyday", "episode": 2 },
-    { "id": "AYaWv5bZQWI", "title": "Why Is St. Andrew Called the First-Called? Orthodox Feast Explained", "series": "saints", "episode": 3 }
+    {"id": "rl5B6YrLqoM", "title": "What Happened on the First Christmas? The Orthodox Nativity Story Explained", "series": "nativity", "page": "what-happened-on-the-first-christmas-orthodox-nativity-story"},
+    {"id": "VKY-Lg4MvXg", "title": "Why Do Orthodox Christians Read the Psalms Every Day?", "series": "everyday", "episode": 17, "page": "why-do-orthodox-christians-read-the-psalms-every-day"},
+    {"id": "IVuryaQvYMk", "title": "How Did a Brick Explain the Holy Trinity? St. Spyridon", "series": "saints", "episode": 16, "page": "how-did-a-brick-explain-the-holy-trinity-st-spyridon"},
+    {"id": "g2tUG5FS6Mc", "title": "What Is an Orthodox Name Day?", "series": "everyday", "episode": 15, "page": "what-is-an-orthodox-name-day"},
+    {"id": "AqEsGDmRraM", "title": "Who Was St. Herman of Alaska? Orthodox Saint Explained", "series": "saints", "episode": 12},
+    {"id": "CpPxTodNnKA", "title": "Do Orthodox Christians Have Guardian Angels?", "series": "everyday", "episode": 9, "page": "do-orthodox-christians-have-guardian-angels"},
+    {"id": "maCPExEv9AQ", "title": "Why Do Orthodox Christians Pray Before Meals?", "series": "everyday", "episode": 8, "page": "why-do-orthodox-christians-pray-before-meals"},
+    {"id": "156czw5Nevw", "title": "What Is the Jesus Prayer? Orthodox Prayer Rope Explained", "series": "everyday", "episode": 7, "page": "what-is-the-jesus-prayer-orthodox-prayer-rope"},
+    {"id": "bU0AK364pZw", "title": "Why Is St. Nicholas Famous for Secret Gifts? Orthodox Feast Explained", "series": "saints", "episode": 6, "page": "why-is-st-nicholas-famous-for-secret-gifts"},
+    {"id": "uLe0G8E7T3A", "title": "What Is Holy Water? Orthodox Theophany Explained", "series": "nativity", "episode": 10, "page": "what-is-holy-water-orthodox-theophany-explained"},
+    {"id": "g0k4yjhe4AI", "title": "Why Do Orthodox Christians Fast 40 Days Before the Nativity of Christ?", "series": "nativity", "episode": 1, "page": "why-do-orthodox-christians-fast-before-christmas"},
+    {"id": "sF53gJFpPBc", "title": "Why Do Orthodox Christians Stand in Church? Candles Explained", "series": "everyday", "episode": 5, "page": "why-do-orthodox-christians-stand-in-church-candles-explained"},
+    {"id": "KFGk7ZCdEhg", "title": "Why Do Orthodox Christians Kiss Icons?", "series": "everyday", "episode": 4, "page": "why-do-orthodox-christians-kiss-icons"},
+    {"id": "A4X0H3z_kM8", "title": "Why Do Orthodox Christians Make the Sign of the Cross?", "series": "everyday", "episode": 2, "page": "why-do-orthodox-christians-make-the-sign-of-the-cross"},
+    {"id": "AYaWv5bZQWI", "title": "Why Is St. Andrew Called the First-Called? Orthodox Feast Explained", "series": "saints", "episode": 3, "page": "why-is-st-andrew-called-the-first-called"}
   ]
 }

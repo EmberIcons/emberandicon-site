@@ -70,3 +70,10 @@ Delete its line from `videos.json` (if it was the last line, remove the comma fr
 - Never use the words "kids" or "families".
 - No comment sections, analytics or trackers.
 - Do not add outside images; the only image is the channel's own avatar.
+
+## Written episode pages (SEO)
+
+Each published video also gets a written page in `episodes/` (summary, takeaways, Q&A, YouTube embed).
+Content lives in `/workspace/emberandicon-seo/episodes_data.py`; run `python3 /workspace/emberandicon-seo/build.py`
+only after restoring pages from git (the script edits index/watch/about once). After pushing, submit new URLs via IndexNow
+(key file in the site root). Old Calendar / ancient Fathers only; no "kids"/"families" wording; no personal info.
