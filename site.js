@@ -1,10 +1,10 @@
-/* Ember & Icon: renders the video list from videos.json.
-   Privacy: no YouTube iframe is loaded until a visitor clicks a video's play button.
-   Thumbnails come from YouTube's image server only when the page is shown. */
+/* Ember & Icon: progressive enhancement only.
+   The full episode catalog is already in the page HTML (works with JavaScript off).
+   With JavaScript on, this adds: series filter pills, search, a click-to-load video on "Start here",
+   and a copy button for the RSS address.
+   Privacy: no YouTube iframe is loaded until a visitor clicks play. */
 (function () {
   "use strict";
-
-  var SERIES_FALLBACK = "more";
 
   function el(tag, attrs, text) {
     var e = document.createElement(tag);
@@ -13,128 +13,94 @@
     return e;
   }
 
-  function playButton(v) {
-    var btn = el("button", {
-      "class": "thumb",
-      "type": "button",
-      "aria-label": "Play video: " + v.title
+  function enhanceCatalog(root) {
+    var cards = Array.prototype.slice.call(root.querySelectorAll(".cat-card"));
+    var sections = Array.prototype.slice.call(root.querySelectorAll("[data-series-section]"));
+    if (!cards.length) return;
+    var tools = el("div", { "class": "catalog-tools", "role": "group", "aria-label": "Filter episodes" });
+    var status = el("p", { "class": "catalog-status", "role": "status", "aria-live": "polite" });
+    var current = "all";
+    var query = "";
+
+    function apply() {
+      var shown = 0;
+      cards.forEach(function (c) {
+        var okSeries = current === "all" || c.getAttribute("data-series") === current;
+        var okText = !query || (c.getAttribute("data-search") || "").indexOf(query) !== -1;
+        var show = okSeries && okText;
+        c.hidden = !show;
+        if (show) shown++;
+      });
+      sections.forEach(function (s) {
+        s.hidden = !s.querySelector(".cat-card:not([hidden])");
+      });
+      status.textContent = shown === cards.length ? "Showing all " + shown + " episodes." : "Showing " + shown + " of " + cards.length + " episodes.";
+    }
+
+    var pills = [];
+    function addPill(id, label) {
+      var b = el("button", { "type": "button", "class": "pill", "aria-pressed": id === "all" ? "true" : "false" }, label);
+      b.addEventListener("click", function () {
+        current = id;
+        pills.forEach(function (p) { p.setAttribute("aria-pressed", p === b ? "true" : "false"); });
+        apply();
+      });
+      pills.push(b);
+      tools.appendChild(b);
+    }
+    addPill("all", "All");
+    sections.forEach(function (s) {
+      var h = s.querySelector(".series-title");
+      addPill(s.getAttribute("data-series-section"), h ? h.textContent : s.getAttribute("data-series-section"));
     });
-    var img = el("img", {
-      "src": "https://i.ytimg.com/vi/" + encodeURIComponent(v.id) + "/hqdefault.jpg",
-      "alt": "",
-      "loading": "lazy",
-      "decoding": "async",
-      "width": "480",
-      "height": "360"
-    });
-    btn.appendChild(img);
-    btn.appendChild(el("span", { "class": "play", "aria-hidden": "true" }));
-    btn.addEventListener("click", function () {
+    var search = el("input", { "type": "search", "class": "catalog-search", "placeholder": "Search episodes", "aria-label": "Search episodes" });
+    search.addEventListener("input", function () { query = search.value.trim().toLowerCase(); apply(); });
+    tools.appendChild(search);
+
+    var nav = root.querySelector(".series-nav");
+    if (nav) { nav.parentNode.insertBefore(tools, nav); nav.hidden = true; } else { root.insertBefore(tools, root.firstChild); }
+    root.insertBefore(status, tools.nextSibling);
+    apply();
+  }
+
+  function enhanceStart(box) {
+    var link = box.querySelector("a");
+    var id = box.getAttribute("data-yt");
+    if (!link || !id) return;
+    link.addEventListener("click", function (ev) {
+      ev.preventDefault();
       var frame = el("iframe", {
-        "src": "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(v.id) + "?autoplay=1&rel=0",
-        "title": v.title,
-        "loading": "lazy",
+        "src": "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0",
+        "title": box.getAttribute("data-title") || "Ember & Icon video",
         "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share",
         "referrerpolicy": "strict-origin-when-cross-origin",
         "allowfullscreen": ""
       });
-      var wrap = btn.parentNode;
-      wrap.replaceChild(frame, btn);
+      box.replaceChild(frame, link);
       frame.focus();
     });
-    return btn;
   }
 
-  function card(v) {
-    var art = el("article", { "class": "video-card", "id": "v-" + v.id });
-    var box = el("div", { "class": "player" });
-    box.appendChild(playButton(v));
-    art.appendChild(box);
-    var h = el("h3", { "class": "video-title" });
-    var a = v.page
-      ? el("a", { "href": "episodes/" + encodeURIComponent(v.page) + ".html" }, v.title)
-      : el("a", { "href": "https://www.youtube.com/shorts/" + encodeURIComponent(v.id), "rel": "noopener" }, v.title);
-    h.appendChild(a);
-    art.appendChild(h);
-    var links = el("p", { "class": "card-links" });
-    if (v.page) {
-      links.appendChild(el("a", { "href": "episodes/" + encodeURIComponent(v.page) + ".html" }, "Read the guide"));
-      links.appendChild(document.createTextNode(" · "));
-    }
-    links.appendChild(el("a", { "href": "https://www.youtube.com/watch?v=" + encodeURIComponent(v.id), "rel": "noopener" }, "Watch on YouTube"));
-    art.appendChild(links);
-    return art;
-  }
-
-  function grid(list) {
-    var g = el("div", { "class": "video-grid" });
-    list.forEach(function (v) { g.appendChild(card(v)); });
-    return g;
-  }
-
-  function renderNewest(target, data) {
-    var n = parseInt(target.getAttribute("data-count") || "6", 10);
-    target.appendChild(grid(data.videos.slice(0, n)));
-  }
-
-  function renderSeries(target, data) {
-    var known = {};
-    data.series.forEach(function (s) { known[s.id] = true; });
-    var groups = data.series.map(function (s) {
-      return { s: s, list: data.videos.filter(function (v) { return v.series === s.id; }) };
+  function enhanceFeed(input) {
+    var btn = el("button", { "type": "button", "class": "copy-btn" }, "Copy");
+    var done = el("span", { "role": "status", "aria-live": "polite" });
+    btn.addEventListener("click", function () {
+      function ok() { done.textContent = "Copied"; setTimeout(function () { done.textContent = ""; }, 2000); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(input.value).then(ok, function () { input.select(); });
+      } else { input.select(); try { document.execCommand("copy"); ok(); } catch (e) { /* user can copy by hand */ } }
     });
-    var other = data.videos.filter(function (v) { return !known[v.series]; });
-    if (other.length) groups.push({ s: { id: SERIES_FALLBACK, name: "More videos" }, list: other });
-
-    var nav = el("nav", { "class": "series-nav", "aria-label": "Series" });
-    var ul = el("ul");
-    groups.forEach(function (g) {
-      if (!g.list.length) return;
-      var li = el("li");
-      li.appendChild(el("a", { "href": "#" + g.s.id }, g.s.name + " (" + g.list.length + ")"));
-      ul.appendChild(li);
-    });
-    nav.appendChild(ul);
-    target.appendChild(nav);
-
-    groups.forEach(function (g) {
-      if (!g.list.length) return;
-      var sec = el("section", { "class": "series", "id": g.s.id });
-      var h = el("h2", null, g.s.name);
-      sec.appendChild(h);
-      if (g.s.youtubePlaylist) {
-        var p = el("p", { "class": "series-link" });
-        p.appendChild(el("a", {
-          "href": "https://www.youtube.com/playlist?list=" + encodeURIComponent(g.s.youtubePlaylist),
-          "rel": "noopener"
-        }, "View this playlist on YouTube"));
-        sec.appendChild(p);
-      }
-      sec.appendChild(grid(g.list));
-      target.appendChild(sec);
-    });
-  }
-
-  function fail(target) {
-    var p = el("p", { "class": "note" }, "The video list could not be loaded here. ");
-    p.appendChild(el("a", { "href": "https://www.youtube.com/@EmberAndIcon", "rel": "noopener" },
-      "Watch all videos on our YouTube channel."));
-    target.appendChild(p);
+    input.addEventListener("focus", function () { input.select(); });
+    input.parentNode.appendChild(btn);
+    input.parentNode.appendChild(done);
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    var newest = document.getElementById("newest");
-    var series = document.getElementById("by-series");
-    if (!newest && !series) return;
-    fetch("videos.json", { cache: "no-cache" })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (data) {
-        if (newest) renderNewest(newest, data);
-        if (series) renderSeries(series, data);
-      })
-      .catch(function () {
-        if (newest) fail(newest);
-        if (series) fail(series);
-      });
+    var cat = document.getElementById("catalog");
+    if (cat) enhanceCatalog(cat);
+    var start = document.querySelector(".player-box[data-yt]");
+    if (start) enhanceStart(start);
+    var feed = document.getElementById("feed-url");
+    if (feed) enhanceFeed(feed);
   });
 })();

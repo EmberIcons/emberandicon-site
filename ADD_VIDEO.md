@@ -1,7 +1,9 @@
 # Adding a video to the Ember & Icon website
 
-The whole video list lives in **one file: `videos.json`**. Adding a video is a one-line edit.
-No build step is needed: save the file, upload or commit the folder, and the site updates.
+The video list lives in **videos.json**, and the written guides live in
+/workspace/emberandicon-seo/episodes_data.py. The home page and Watch page are generated as plain HTML
+(the full catalog displays even with JavaScript turned off), so adding a video means updating the data
+and re-running the two build scripts.
 
 ## When to add a video
 
@@ -10,70 +12,34 @@ still READY, pending, private, unlisted, scheduled, or only on another platform.
 
 ## Steps
 
-1. Get the YouTube video ID. It is the 11-character code in the video's link:
-   - `https://www.youtube.com/shorts/`**`maCPExEv9AQ`** → ID is `maCPExEv9AQ`
-   - `https://youtu.be/`**`maCPExEv9AQ`** → ID is `maCPExEv9AQ`
+1. Get the YouTube video ID (the 11-character code in the video's link).
+2. Add the episode to /workspace/emberandicon-seo/episodes_data.py (slug, title, lead, body, takeaways, FAQ,
+   sources, related) and its upload date and duration to yt_meta.json.
+3. Put a clean, subtitle-free 9:16 thumbnail at assets/thumbs/epNN.jpg (a still frame from the episode's stills folder,
+   never a frame with burned-in subtitles).
+4. Add one line at the top of "videos" in videos.json (newest first), with the series ID
+   (everyday, saints or nativity).
+5. Run, in order:
 
-2. Open `videos.json`. Under `"videos"`, add one line **at the top of the list** (newest first):
+   python3 /workspace/emberandicon-seo/build_pages_1212.py   (guides, episodes index, sitemap, feed)
+   python3 /workspace/emberandicon-seo/build_home_1212.py    (home page and Watch page catalog)
 
-   ```json
-   { "id": "XXXXXXXXXXX", "title": "Video Title Without #shorts", "series": "everyday", "episode": 18 },
-   ```
+6. Check videos.json, feed.xml and sitemap.xml are valid, then preview locally:
 
-   - `id`: the YouTube video ID.
-   - `title`: the video's title (leave off the "#shorts" tag).
-   - `series`: one of the series IDs listed under `"series"`:
-     - `everyday` = Everyday Orthodoxy
-     - `saints` = Saints of the Church
-     - `nativity` = Feasts & Fasts: The Nativity Season
-     - If you use a series ID that isn't listed, the video appears under "More videos".
-   - `episode`: the episode number (for reference only; not shown on the site). Optional.
-
-   **Commas matter:** every line ends with a comma except the last line in the list.
-   So when you add a new line at the top, make sure the line below it still has its comma,
-   and the new top line has a comma too.
-
-3. Check the file is still valid JSON (optional):
-
-   ```bash
-   python3 -m json.tool videos.json > /dev/null && echo "videos.json is OK"
-   ```
-
-4. Preview locally (optional):
-
-   ```bash
    cd /workspace/site-emberandicon && python3 -m http.server 8080
-   ```
 
-   Then open http://localhost:8080/ and http://localhost:8080/watch.html.
-
-5. Publish: upload the changed `videos.json` (GitHub Pages: commit and push; the site redeploys by itself).
+7. Publish: commit and push (GitHub Pages redeploys by itself), then submit the new URLs via IndexNow.
 
 ## Adding a new series or playlist
 
-Add one line under `"series"` in `videos.json`:
-
-```json
-{ "id": "lent", "name": "Great Lent & Pascha", "youtubePlaylist": "PLAYLIST_ID" }
-```
-
-The playlist ID is the `list=` value in the playlist link. `youtubePlaylist` is optional.
-Then use that `id` as the `series` for videos in it.
-
-## Removing a video
-
-Delete its line from `videos.json` (if it was the last line, remove the comma from the new last line).
+Add one line under "series" in videos.json with an id, a name and an optional youtubePlaylist ID, then use that
+id as the series for videos in it.
 
 ## Rules for site text
 
 - No personal information about the channel owner, and no parish, priest or location names.
-- Never use the words "kids" or "families".
-- No comment sections, analytics or trackers.
-- Do not add outside images; the only image is the channel's own avatar.
-
-## Written episode pages (SEO)
-
-Each published video also gets a written page in `episodes/` (summary, takeaways, Q&A, YouTube embed).
-Content lives in `/workspace/emberandicon-seo/episodes_data.py`; run `python3 /workspace/emberandicon-seo/build.py`
-only after restoring pages from git (the script edits index/watch/about once). After pushing, submit new URLs via IndexNow
-(key file in the site root). Old Calendar / ancient Fathers only; no "kids"/"families" wording; no personal info.
+- Never use the word "kids" or the plural of "family" in site text. Say "parishes, Sunday schools and homeschoolers",
+  or "anyone curious about the faith".
+- No comment sections and no trackers beyond the existing privacy-friendly counter.
+- Only the channel's own artwork. Never a frame with burned-in subtitles.
+- Church dates follow the Julian (Old) Calendar, civil dates in parentheses.
