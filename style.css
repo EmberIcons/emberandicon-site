@@ -220,3 +220,5 @@ h2::after { content: ""; display: block; width: 64px; height: 3px; background: v
 .feed-copy input { flex: 1 1 12rem; min-width: 0; font: inherit; font-size: .85rem; padding: .4rem .6rem; border-radius: 8px; border: 1px solid var(--gold-soft); background: #fffdf8; color: var(--ink); }
 .copy-btn { font: inherit; font-weight: 700; padding: .4rem .9rem; border-radius: 999px; border: 2px solid var(--gold-soft); background: transparent; color: #fff; cursor: pointer; }
 .copy-btn:hover { background: rgba(255,255,255,.12); }
+.footer-support { color: #cfc3ad; margin: 0; }
+.footer-support a { font-weight: 700; }
