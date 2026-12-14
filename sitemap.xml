@@ -271,4 +271,60 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/the-lamp-that-never-goes-out.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://emberandicon.com/assets/thumbs/ep22.jpg</video:thumbnail_loc>
+      <video:title>The Lamp That Never Goes Out</video:title>
+      <video:description>Why does a small red lamp burn before the icons in Orthodox homes, often day and night? The lampada, or vigil lamp, its olive oil, and what its steady light teaches us about prayer.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Z8vL2WGjReU</video:player_loc>
+      <video:duration>59</video:duration>
+      <video:publication_date>2026-12-14T00:16:00-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/papou-is-nervous-before-confession.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://emberandicon.com/assets/thumbs/ep23.jpg</video:thumbnail_loc>
+      <video:title>Papou Is Nervous Before Confession</video:title>
+      <video:description>Why do Orthodox Christians confess to a priest if they can tell God directly? In Confession we tell our sins to God, the priest is a witness, and Christ is the One who forgives.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/GCdqVIG83o4</video:player_loc>
+      <video:duration>59</video:duration>
+      <video:publication_date>2026-12-14T00:16:46-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/st-john-chrysostoms-last-words.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://emberandicon.com/assets/thumbs/ep24.jpg</video:thumbnail_loc>
+      <video:title>St. John Chrysostom&#x27;s Last Words</video:title>
+      <video:description>The last words of St. John Chrysostom were &quot;Glory to God for all things,&quot; spoken in exile after a forced march. Why Orthodox Christians thank God even in hard times.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/C-87EmUXdo8</video:player_loc>
+      <video:duration>59</video:duration>
+      <video:publication_date>2026-12-14T00:17:51-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://emberandicon.com/episodes/the-first-prayer-o-heavenly-king.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://emberandicon.com/assets/thumbs/ep25.jpg</video:thumbnail_loc>
+      <video:title>The First Prayer: O Heavenly King</video:title>
+      <video:description>Why do Orthodox prayers usually begin with O Heavenly King? This prayer to the Holy Spirit asks Him to come and abide in us, because the Spirit helps our weakness when we do not know how to pray.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/uJ--elPJbcQ</video:player_loc>
+      <video:duration>54</video:duration>
+      <video:publication_date>2026-12-14T00:21:06-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
